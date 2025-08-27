@@ -131,9 +131,9 @@ def evaluate_model(model, X, y, name='Dataset', logger=None):
         print(report)
 
 # ---------------------- evaluate on training set ---------------------- #
-evaluate_model(model, X_resampled_selected, y_resampled, split_name='Train', logger=logger)
-evaluate_model(model, X_val_selected, y_val, split_name='Validation', logger=logger)
-evaluate_model(model, X_test_selected, y_test, split_name='Test', logger=logger)
+evaluate_model(model, X_resampled_selected, y_resampled, name='Train', logger=logger)
+evaluate_model(model, X_val_selected, y_val, name='Validation', logger=logger)
+evaluate_model(model, X_test_selected, y_test, name='Test', logger=logger)
 
 # get the y test values
 y_test_pred = model.predict(X_test_selected)
