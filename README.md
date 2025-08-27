@@ -32,9 +32,9 @@ The structure of the folder originally is as follows:
     Random_Forest_Model/
     ├── feature_datasets/
     │   ├── fragilesites.tsv
-    │   ├── oncogenes.tsv
+    │   └── oncogenes.tsv
     ├── raw_data/
-    │   ├── raw_VISATLAS.csv
+    │   └── raw_VISATLAS.csv
     ├── 1_process_data.py
     ├── 2_random_forest_model_development.py
     ├── 3_model.py
@@ -85,7 +85,7 @@ The structure should look like this:
 ```markdown
     Random_Forest_Model/
     ├── data/
-    │   ├── integration_site_data.csv
+    │   └── integration_site_data.csv
     ├── feature_datasets/
     │   ├── cpgIslandExtUnmasked.txt
     │   ├── fragilesites.tsv
@@ -94,27 +94,27 @@ The structure should look like this:
     │   ├── microsat.txt
     │   ├── oncogenes.tsv
     │   ├── polyDb.txt
-    │   ├── rnaCluster.txt
+    │   └── rnaCluster.txt
     ├── figures/
     │   ├── confusion_matrix.png
     │   ├── decision_tree.png
     │   ├── features.png
-    │   ├── ROC_curve.png
+    │   └── ROC_curve.png
     ├── logs/
     │   ├── 1_process_data_log.log
     │   ├── 2_random_forest_model_development_log.log
-    │   ├── 3_model_log.log
+    │   └── 3_model_log.log
     ├── raw_data/
     │   ├── hg19_integration_sites.bed
     │   ├── raw_bed.bed
     │   ├── raw_VISATLAS.csv
-    │   ├── unMapped_sites.bed
+    │   └── unMapped_sites.bed
     ├── reference_files/
     │   ├── hg19-blacklist.v2.bed
     │   ├── hg19.chrom.sizes
     │   ├── hg38ToHg19.over.chain
     │   ├── wgEncodeCrgMapabilityAlign100mer.bed
-    │   ├── wgEncodeCrgMapabilityAlign100mer.bigWig
+    │   └── wgEncodeCrgMapabilityAlign100mer.bigWig
     ├── 1_process_data.py
     ├── 2_random_forest_model_development.py
     ├── 3_model.py
